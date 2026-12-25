@@ -1,0 +1,1 @@
+# com.esca.lib.core
