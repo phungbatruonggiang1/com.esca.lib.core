@@ -1,0 +1,10 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/@CMAKE_INSTALL_INCLUDEDIR@
+
+Name: esca-core
+Description: The frame every ESCA service is built on
+Version: @PROJECT_VERSION@
+Requires: sdbus-c++
+Libs: -L${libdir} -lesca-core
+Cflags: -I${includedir}
